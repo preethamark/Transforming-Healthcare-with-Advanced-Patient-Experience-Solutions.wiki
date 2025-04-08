@@ -38,15 +38,15 @@ Modern patient payment systems integrate with online portals, enabling patients 
 **Benefits for Healthcare Providers**
 Automation doesn’t just help patients — it provides enormous benefits for healthcare providers:
 
-Faster payment turnaround due to real-time invoicing and reminders.
+* Faster payment turnaround due to real-time invoicing and reminders.
 
-Fewer billing errors, which means less time spent on claim rejections and patient disputes.
+* Fewer billing errors, which means less time spent on claim rejections and patient disputes.
 
-Reduced staff workload, freeing up time for more valuable tasks like patient care and revenue strategy.
+* Reduced staff workload, freeing up time for more valuable tasks like patient care and revenue strategy.
 
-Better cash flow forecasting through predictable payment patterns.
+* Better cash flow forecasting through predictable payment patterns.
 
-Improved compliance with automated tracking and reporting.
+* Improved compliance with automated tracking and reporting.
 
 Together, these advantages result in a more efficient operation and a more financially healthy practice.
 
